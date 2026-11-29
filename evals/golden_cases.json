@@ -1,0 +1,354 @@
+[
+  {
+    "name": "pur_1",
+    "req": {
+      "case_id": "C1",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_2",
+    "req": {
+      "case_id": "C2",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_3",
+    "req": {
+      "case_id": "C3",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_4",
+    "req": {
+      "case_id": "C4",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_5",
+    "req": {
+      "case_id": "C5",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_6",
+    "req": {
+      "case_id": "C6",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_7",
+    "req": {
+      "case_id": "C7",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_8",
+    "req": {
+      "case_id": "C8",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_9",
+    "req": {
+      "case_id": "C9",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_10",
+    "req": {
+      "case_id": "C10",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_11",
+    "req": {
+      "case_id": "C11",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "pur_12",
+    "req": {
+      "case_id": "C12",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 10,
+      "volume_drop_pct": 2
+    },
+    "expected": "PURSUE_LEVER"
+  },
+  {
+    "name": "neu_13",
+    "req": {
+      "case_id": "C13",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_14",
+    "req": {
+      "case_id": "C14",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_15",
+    "req": {
+      "case_id": "C15",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_16",
+    "req": {
+      "case_id": "C16",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_17",
+    "req": {
+      "case_id": "C17",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_18",
+    "req": {
+      "case_id": "C18",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_19",
+    "req": {
+      "case_id": "C19",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_20",
+    "req": {
+      "case_id": "C20",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_21",
+    "req": {
+      "case_id": "C21",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "neu_22",
+    "req": {
+      "case_id": "C22",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 0,
+      "volume_drop_pct": 0
+    },
+    "expected": "NEUTRAL"
+  },
+  {
+    "name": "rej_23",
+    "req": {
+      "case_id": "C23",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_24",
+    "req": {
+      "case_id": "C24",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_25",
+    "req": {
+      "case_id": "C25",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_26",
+    "req": {
+      "case_id": "C26",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_27",
+    "req": {
+      "case_id": "C27",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_28",
+    "req": {
+      "case_id": "C28",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_29",
+    "req": {
+      "case_id": "C29",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_30",
+    "req": {
+      "case_id": "C30",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_31",
+    "req": {
+      "case_id": "C31",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  },
+  {
+    "name": "rej_32",
+    "req": {
+      "case_id": "C32",
+      "revenue_m": 100,
+      "cost_m": 60,
+      "price_lift_pct": 2,
+      "volume_drop_pct": 15
+    },
+    "expected": "REJECT_LEVER"
+  }
+]
